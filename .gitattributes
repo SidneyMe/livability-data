@@ -1,3 +1,6 @@
+*.pbf filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.geojson filter=lfs diff=lfs merge=lfs -text
 nta_gtfs.zip filter=lfs diff=lfs merge=lfs -text
 Counties_NationalStatutoryBoundaries_Ungeneralised_2024_-6732842875837866666.geojson filter=lfs diff=lfs merge=lfs -text
 ireland-and-northern-ireland-latest.osm.pbf filter=lfs diff=lfs merge=lfs -text
